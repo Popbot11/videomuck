@@ -9,28 +9,168 @@
                 background-color: rgba(255, 213, 59, 0.292);
 
             }
+
+            #deck1 {
+                width: 49%;
+                background-color: red;
+                text-align: center;
+                
+            }
+            #deck2 {
+                width: 50%;
+                background-color: white;
+                text-align: center;
+                
+            }
         </style>
     </head>
 
     <body>
         <!-- <iframe src="https://youtu.be/87e-CfN6b4o?si=SCdjCKaVaKFkCANx" width="100%" height="100%"></iframe> -->
-        <span>OUTPUT:</span><span id="message">___</span>
+        <span>OUTPUT:</span><span id="message">___</span> <br>
 
         <!-- <iframe width="560" height="315" src="https://www.youtube.com/embed/BntIinjPNRw?si=PZfiPLYJRT5IYqRN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>  -->
-
+         <div id="player"></div>
         <script>
+            function output(message) {
+                console.log(message);
+                document.getElementById("message").innerHTML=message;
+            }
+
+
             if (window.max) {
-               console.log("This webpage is loaded in Max, from a jweb object");
-               document.getElementById("message").innerHTML="This webpage is loaded in Max, from a jweb object";
+               output("This webpage is loaded in Max, from a jweb object")
             } else {
-                console.log("This webpage is not loaded in Max.");
-                document.getElementById("message").innerHTML="This webpage is not loaded in Max.";
+                output("This webpage is not loaded in Max.")
             }
 
             window.max.bindInlet("foo", (args) => {
                 window.max.outlet(`got foo with ${args}`);
-                document.getElementById("message").innerHTML=args;
+                output(args)
             });
+
+            
+
+
+            window.max.bindInlet("get", (args) => {
+                switch (args) {
+                    case "duration":
+                        window.max.outlet("duration", player.getDuration());
+                        break;
+                    case "currentTime": 
+                        window.max.outlet("currentTime", player.getCurrentTime());
+                    default:
+                        break;
+                }
+            });
+
+            window.max.bindInlet("seek", (args) => {
+                player.seekTo(args, true);
+                output(args)
+            });
+
+            window.max.bindInlet("speed", (args) => {
+                player.setPlaybackRate(args)
+                output(args)
+            });
+
+            window.max.bindInlet("load", (args) => {
+                player.loadVideoById(args);
+                player.playVideo();
+                window.max.outlet("duration", player.getDuration());
+            });
+
+            
+
+   
+
+            // -=-=-=-=-=-
+
+            var tag = document.createElement('script');
+            tag.src = "https://www.youtube.com/iframe_api";
+           
+            var firstScriptTag = document.getElementsByTagName('script')[0];
+            firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+
+            var player;
+            function onYouTubeIframeAPIReady() {
+                player = new YT.Player('player', {
+                height: '100%',
+                width: '100%',
+                videoId: 'oe6g6yeADkM',
+                playerVars: {
+                    'playsinline': 1,
+                    "controls": 0,
+                },
+                events: {
+                    'onReady': onPlayerReady,
+                    'onStateChange': onPlayerStateChange
+                }
+                });
+            }
+
+            function onPlayerReady(event) {
+                // event.target.playVideo();
+            }
+
+            // 5. The API calls this function when the player's state changes.
+            //    The function indicates that when playing a video (state=1),
+            //    the player should play for six seconds and then stop.
+            var done = false;
+            function onPlayerStateChange(event) {
+                if (event.data == YT.PlayerState.PLAYING && !done) {
+                    setTimeout(stopVideo, 6000);
+                    done = true;
+                }
+            }
+            function stopVideo() {
+                player.stopVideo();
+            }
+
+
+            
+            
+            
+
+
         </script>
+<!-- ":
+"horse":                      "v_3JrgUc-pg",
+"hockey squeak":              "mTJghBhCxTE",
+"minecraft":                  "F8yH8s-PiLk",
+"ganets":                     "L1qGPL-IMg0",
+"studio":                     "iBm1S-QJ-FI",
+"guitar":                     "kvVi-ce8OhQ",
+"worms":                      "-pMofz4t1m8",
+"amazing train":              "E-zHPwukDf4",
+"dock":                       "dnSgZFqTQqc",
+"vape review":                "3O1_wXYrwro",
+"keyboard choir":             "xfK-Ie4tpNc",
+"rza guitar center promo":    "59NVvnkJ0Sw",
+"church":                     "zXZwSxhCdyc",
+"me at the goo":              "PYqAHvVm_34",
+"sines":                      "nSo6WlGk5jw",
+"bubble sort ":               "-hnhmFN4rJo"
+-->
+
+<!-- 
+v_3JrgUc-pg
+mTJghBhCxTE
+F8yH8s-PiLk
+L1qGPL-IMg0
+iBm1S-QJ-FI
+kvVi-ce8OhQ
+-pMofz4t1m8
+E-zHPwukDf4
+dnSgZFqTQqc
+3O1_wXYrwro
+xfK-Ie4tpNc
+59NVvnkJ0Sw
+zXZwSxhCdyc
+PYqAHvVm_34
+nSo6WlGk5jw
+-hnhmFN4rJo 
+-->
+
     </body>
 </html>
