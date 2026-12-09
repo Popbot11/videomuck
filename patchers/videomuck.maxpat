@@ -9,7 +9,7 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 34.0, 77.0, 1980.0, 1169.0 ],
+        "rect": [ -53.0, 195.0, 1980.0, 1169.0 ],
         "boxes": [
             {
                 "box": {
@@ -391,74 +391,6 @@
                     "outlettype": [ "int", "int", "int", "int" ],
                     "patching_rect": [ 762.1951219512196, 75.60975609756098, 50.5, 22.0 ],
                     "text": "key"
-                }
-            },
-            {
-                "box": {
-                    "fontname": "JetBrains Mono",
-                    "id": "obj-212",
-                    "linecount": 16,
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 880.6451612903226, 1658.0645161290322, 291.7910447761194, 260.0 ],
-                    "text": "horse: v_3JrgUc-pg\nhockey squeak: mTJghBhCxTE\nminecraft: F8yH8s-PiLk\nganets: L1qGPL-IMg0\nstudio: iBm1S-QJ-FI\nguitar: kvVi-ce8OhQ\nworms: -pMofz4t1m8\namazing train: E-zHPwukDf4\ndock: dnSgZFqTQqc\nvape review: 3O1_wXYrwro\nkeyboard choir: xfK-Ie4tpNc\nrza guitar center promo: 59NVvnkJ0Sw\nchurch: zXZwSxhCdyc\nme at the goo: PYqAHvVm_34\nsines: nSo6WlGk5jw\nbubble sort: -hnhmFN4rJo",
-                    "textjustification": 2
-                }
-            },
-            {
-                "box": {
-                    "id": "obj-35",
-                    "linecount": 4,
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 1254.8387096774193, 1464.516129032258, 155.0, 62.0 ],
-                    "text": "any suggestions for particular videos that you think could be fun to chop through? (its ok if not)"
-                }
-            },
-            {
-                "box": {
-                    "id": "obj-34",
-                    "linecount": 11,
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 1103.225806451613, 1464.516129032258, 161.0, 158.0 ],
-                    "text": "what would you find intuitive in terms of control? i want to try and do everything with just laptop keyboard inputs, which is a bit restrictive. when you performed usign electronics with an ensemble in the past, does a piece requiring a specific midi controller often pose issues for reproducabillity?"
-                }
-            },
-            {
-                "box": {
-                    "id": "obj-29",
-                    "linecount": 8,
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 948.3870967741935, 1464.516129032258, 152.0, 117.0 ],
-                    "text": "what capabillities does the youtube API give me? I've never actually used a javascript API so this is new territory. will other people be able to load it? do i need a dynamic page instead of a static one? "
-                }
-            },
-            {
-                "box": {
-                    "id": "obj-18",
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 880.6451612903226, 1416.1290322580646, 150.0, 20.0 ],
-                    "text": "3 QUESTIONS:",
-                    "textcolor": [ 0.0, 1.0, 0.09411764705882353, 1.0 ]
-                }
-            },
-            {
-                "box": {
-                    "id": "obj-3",
-                    "linecount": 10,
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 729.0322580645161, 1429.032258064516, 189.83050847457628, 158.0 ],
-                    "text": "TODO:\n\nreport video duration\nscrub bar functions as \"playhead\"\nkeyboard input\n - space play/pause\n - left/right= forward / backward \n - updown = speed up/down\n - numbers  = queue points\n\n"
                 }
             },
             {
