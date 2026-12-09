@@ -145,7 +145,7 @@
                 "box": {
                     "fontsize": 25.0,
                     "id": "obj-10",
-                    "items": [ "horse", ",", "hockeysqueak", ",", "minecraft", ",", "ganets", ",", "guitar", ",", "amazingtrain", ",", "dock", ",", "vapereview", ",", "keyboardchoir", ",", "rzaguitarcenterpromo", ",", "meatthegoo", ",", "sines", ",", "bubblesort", ",", "jupiter", ",", "jermacraft", ",", "fallguy", ",", "blocorz" ],
+                    "items": [ "horse", ",", "hockeysqueak", ",", "minecraft", ",", "ganets", ",", "guitar", ",", "amazingtrain", ",", "dock", ",", "vapereview", ",", "keyboardchoir", ",", "rzaguitarcenterpromo", ",", "meatthegoo", ",", "sines", ",", "bubblesort", ",", "jupiter", ",", "jermacraft", ",", "fallguy", ",", "blocorz", ",", "videomuck" ],
                     "maxclass": "umenu",
                     "numinlets": 1,
                     "numoutlets": 3,
@@ -165,7 +165,7 @@
                     "numoutlets": 1,
                     "outlettype": [ "" ],
                     "patching_rect": [ 1142.8643790849674, 394.51864406779663, 304.80065359477106, 64.0 ],
-                    "text": "horse hockeysqueak minecraft ganets guitar amazingtrain dock vapereview keyboardchoir rzaguitarcenterpromo meatthegoo sines bubblesort jupiter jermacraft fallguy blocorz"
+                    "text": "horse hockeysqueak minecraft ganets guitar amazingtrain dock vapereview keyboardchoir rzaguitarcenterpromo meatthegoo sines bubblesort jupiter jermacraft fallguy blocorz videomuck"
                 }
             },
             {
@@ -928,8 +928,8 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 109.0, 170.1186440677966, 235.0, 22.0 ],
-                    "text": "read http://127.0.0.1:5500/other/index.html"
+                    "patching_rect": [ 121.0, 170.1186440677966, 264.0, 22.0 ],
+                    "text": "read https://popbot11.github.io/videomuck/other/"
                 }
             },
             {
@@ -939,7 +939,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 350.0, 170.1186440677966, 42.0, 22.0 ],
+                    "patching_rect": [ 387.0, 170.1186440677966, 42.0, 22.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 26.962962962962955, 11.11111111111111, 42.0, 22.0 ],
                     "text": "reload"
@@ -969,7 +969,7 @@
                     "presentation": 1,
                     "presentation_rect": [ 19.0, 62.0, 817.0, 736.0 ],
                     "rendermode": 2,
-                    "url": "http://127.0.0.1:5500/other/index.html"
+                    "url": "https://popbot11.github.io/videomuck/other/"
                 }
             },
             {
